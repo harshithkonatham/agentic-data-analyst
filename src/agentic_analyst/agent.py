@@ -1,4 +1,6 @@
-"""Three Claude agents that work as a small analytics team. Mnemonics: PAR (Plan, Analyse, Review). Each agent is a separate Claude conversation.
+"""Three Claude agents that work as a small analytics team.
+
+Mnemonic: PAR (Plan, Analyse, Review). Each agent is a separate Claude conversation.
 
 1. Planner  - reads a profile of the dataset and writes an analysis plan (structured output).
 2. Analyst  - follows the plan using the analysis tools, and records findings with evidence
